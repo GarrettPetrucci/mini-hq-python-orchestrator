@@ -1,0 +1,707 @@
+[
+  {
+    "id": "refresh_weekly_data",
+    "option": 1,
+    "name": "Refresh Completed Weekly Data",
+    "short_name": "Weekly data",
+    "department": "weekly_data",
+    "employee": "Weekly Data employee",
+    "period_semantics": "completed",
+    "inspection": "weekly_data",
+    "production_enabled": true,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [],
+    "refresh_policy": {
+      "target_hours": 12,
+      "requires_completed_game_availability": true,
+      "automatically_refresh": false
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 720,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "demo_stages": [
+      "Validate simulated inputs",
+      "Process simulated work",
+      "Check simulated output",
+      "Complete simulation"
+    ]
+  },
+  {
+    "id": "refresh_player_profiles",
+    "option": 2,
+    "name": "Refresh Player Profiles",
+    "short_name": "Player profiles",
+    "department": "weekly_data",
+    "employee": "Weekly Data employee",
+    "period_semantics": "season",
+    "inspection": "profiles",
+    "production_enabled": true,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [],
+    "refresh_policy": {
+      "target_hours": 24,
+      "requires_completed_game_availability": false,
+      "automatically_refresh": false
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "demo_stages": [
+      "Validate simulated inputs",
+      "Process simulated work",
+      "Check simulated output",
+      "Complete simulation"
+    ]
+  },
+  {
+    "id": "refresh_injury_data",
+    "option": 3,
+    "name": "Refresh Injury Data",
+    "short_name": "Injury intake",
+    "department": "injury_reports",
+    "employee": "Injury Reports employee",
+    "period_semantics": "report",
+    "inspection": "injury_intake",
+    "production_enabled": true,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [],
+    "refresh_policy": {
+      "target_hours": 24,
+      "requires_completed_game_availability": false,
+      "automatically_refresh": false
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "demo_stages": [
+      "Validate simulated inputs",
+      "Process simulated work",
+      "Check simulated output",
+      "Complete simulation"
+    ]
+  },
+  {
+    "id": "prepare_injury_stories",
+    "option": 4,
+    "name": "Prepare Injury Stories",
+    "short_name": "Injury stories",
+    "department": "injury_reports",
+    "employee": "Injury Reports employee",
+    "period_semantics": "phase",
+    "inspection": "prepared",
+    "production_enabled": true,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [
+      {
+        "operation": "refresh_injury_data",
+        "requires": "Successful valid intake for the same season/report week/phase",
+        "match": [
+          "season",
+          "week",
+          "phase"
+        ],
+        "evidence": "main.py; weekly_injury_reports/report_phases.py"
+      }
+    ],
+    "refresh_policy": {
+      "target_hours": null,
+      "requires_completed_game_availability": false,
+      "automatically_refresh": false
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "demo_stages": [
+      "Validate simulated inputs",
+      "Process simulated work",
+      "Check simulated output",
+      "Complete simulation"
+    ]
+  },
+  {
+    "id": "render_afc_west_injuries",
+    "option": 5,
+    "name": "Create AFC West Visuals",
+    "short_name": "AFC West visuals",
+    "department": "injury_reports",
+    "employee": "Injury Reports employee",
+    "period_semantics": "phase",
+    "inspection": "afc_west",
+    "production_enabled": false,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [],
+    "refresh_policy": {
+      "target_hours": null,
+      "requires_completed_game_availability": false,
+      "automatically_refresh": false
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "demo_stages": [
+      "Validate simulated inputs",
+      "Process simulated work",
+      "Check simulated output",
+      "Complete simulation"
+    ]
+  },
+  {
+    "id": "render_all_team_injuries",
+    "option": 6,
+    "name": "Create All-Team Injury Report",
+    "short_name": "All-team injuries",
+    "department": "injury_reports",
+    "employee": "Injury Reports employee",
+    "period_semantics": "phase_or_historical",
+    "inspection": "injury_publication",
+    "production_enabled": false,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [],
+    "refresh_policy": {
+      "target_hours": null,
+      "requires_completed_game_availability": false,
+      "automatically_refresh": false
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "demo_stages": [
+      "Validate simulated inputs",
+      "Process simulated work",
+      "Check simulated output",
+      "Complete simulation"
+    ]
+  },
+  {
+    "id": "build_best_team",
+    "option": 7,
+    "name": "Build Best PPR Weekly Team",
+    "short_name": "Best team build",
+    "department": "best_team",
+    "employee": "Best Team employee",
+    "period_semantics": "completed_legacy",
+    "inspection": "inventory",
+    "production_enabled": false,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [],
+    "refresh_policy": {
+      "target_hours": null,
+      "requires_completed_game_availability": false,
+      "automatically_refresh": false
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "demo_stages": [
+      "Validate simulated inputs",
+      "Process simulated work",
+      "Check simulated output",
+      "Complete simulation"
+    ]
+  },
+  {
+    "id": "render_best_team",
+    "option": 8,
+    "name": "Create Best PPR Team Visual",
+    "short_name": "Best team visual",
+    "department": "best_team",
+    "employee": "Best Team employee",
+    "period_semantics": "completed_legacy",
+    "inspection": "inventory",
+    "production_enabled": false,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [],
+    "refresh_policy": {
+      "target_hours": null,
+      "requires_completed_game_availability": false,
+      "automatically_refresh": false
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "demo_stages": [
+      "Validate simulated inputs",
+      "Process simulated work",
+      "Check simulated output",
+      "Complete simulation"
+    ]
+  },
+  {
+    "id": "calculate_target_share",
+    "option": 9,
+    "name": "Calculate Team Target Share",
+    "short_name": "Target share",
+    "department": "target_share",
+    "employee": "Target Share employee",
+    "period_semantics": "completed_legacy",
+    "inspection": "inventory",
+    "production_enabled": false,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [],
+    "refresh_policy": {
+      "target_hours": null,
+      "requires_completed_game_availability": false,
+      "automatically_refresh": false
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "demo_stages": [
+      "Validate simulated inputs",
+      "Process simulated work",
+      "Check simulated output",
+      "Complete simulation"
+    ]
+  },
+  {
+    "id": "render_target_share",
+    "option": 10,
+    "name": "Create Target Share Visuals",
+    "short_name": "Target share visual",
+    "department": "target_share",
+    "employee": "Target Share employee",
+    "period_semantics": "completed_legacy",
+    "inspection": "inventory",
+    "production_enabled": false,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [],
+    "refresh_policy": {
+      "target_hours": null,
+      "requires_completed_game_availability": false,
+      "automatically_refresh": false
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "demo_stages": [
+      "Validate simulated inputs",
+      "Process simulated work",
+      "Check simulated output",
+      "Complete simulation"
+    ]
+  },
+  {
+    "id": "refresh_rankings_sources",
+    "option": 11,
+    "name": "Refresh Consensus Rankings",
+    "short_name": "Rankings sources",
+    "department": "consensus_rankings",
+    "employee": "Rankings employee",
+    "period_semantics": "report",
+    "inspection": "rankings_sources",
+    "production_enabled": true,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [],
+    "refresh_policy": {
+      "target_hours": null,
+      "requires_completed_game_availability": false,
+      "automatically_refresh": false
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "demo_stages": [
+      "Validate simulated inputs",
+      "Process simulated work",
+      "Check simulated output",
+      "Complete simulation"
+    ]
+  },
+  {
+    "id": "build_consensus_rankings",
+    "option": 12,
+    "name": "Build & Open Consensus Rankings",
+    "short_name": "Rankings build",
+    "department": "consensus_rankings",
+    "employee": "Rankings employee",
+    "period_semantics": "report",
+    "inspection": "consensus_rankings",
+    "production_enabled": false,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [
+      {
+        "operation": "refresh_rankings_sources",
+        "requires": "Valid complete source refresh for the same season/report week",
+        "match": [
+          "season",
+          "week"
+        ],
+        "evidence": "main.py:build_consensus; weekly_consensus.py:load_sources"
+      }
+    ],
+    "refresh_policy": {
+      "target_hours": null,
+      "requires_completed_game_availability": false,
+      "automatically_refresh": false
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "demo_stages": [
+      "Validate simulated inputs",
+      "Process simulated work",
+      "Check simulated output",
+      "Complete simulation"
+    ]
+  },
+  {
+    "id": "build_legacy_website",
+    "option": 13,
+    "name": "Build / Refresh Static Website",
+    "short_name": "Legacy website",
+    "department": "website_publisher",
+    "employee": "Website employee",
+    "period_semantics": "report",
+    "inspection": "legacy_site",
+    "production_enabled": false,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [
+      {
+        "requirement": "approved_authenticated_sources",
+        "requires": "Approved authenticated source outputs; never refresh or approve automatically",
+        "evidence": "weekly_injury_reports/website_export.py; legacy site is separate"
+      }
+    ],
+    "refresh_policy": {
+      "target_hours": null,
+      "requires_completed_game_availability": false,
+      "automatically_refresh": false
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "demo_stages": [
+      "Validate simulated inputs",
+      "Process simulated work",
+      "Check simulated output",
+      "Complete simulation"
+    ]
+  },
+  {
+    "id": "sync_den_website",
+    "option": 14,
+    "name": "Update Den Fantasy Website",
+    "short_name": "Website sync",
+    "department": "website_publisher",
+    "employee": "Website employee",
+    "period_semantics": "report_context_scan",
+    "inspection": "website_publisher",
+    "production_enabled": false,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [
+      {
+        "requirement": "approved_authenticated_sources",
+        "requires": "Approved authenticated source outputs; never refresh or approve automatically",
+        "evidence": "den_fantasy_website/tools/website_sync/core.py:inspect"
+      }
+    ],
+    "refresh_policy": {
+      "target_hours": null,
+      "requires_completed_game_availability": false,
+      "automatically_refresh": false
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "demo_stages": [
+      "Validate simulated inputs",
+      "Process simulated work",
+      "Check simulated output",
+      "Complete simulation"
+    ]
+  },
+  {
+    "id": "refresh_player_usage",
+    "option": 2006,
+    "name": "Player Usage (shared 2006/2007 refresh)",
+    "short_name": "Player Usage",
+    "department": "weekly_data",
+    "employee": "Shared Statistics",
+    "period_semantics": "completed",
+    "inspection": "shared_statistics",
+    "production_enabled": true,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [
+      {
+        "operation": "refresh_weekly_data",
+        "requires": "SUCCESS"
+      },
+      {
+        "operation": "refresh_player_profiles",
+        "requires": "SUCCESS"
+      }
+    ],
+    "shared_execution_group": "statistics_2006_2007",
+    "refresh_policy": {
+      "automatically_refresh": false,
+      "requires_completed_game_availability": true
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 720,
+      "weekdays": []
+    },
+    "demo_stages": [
+      "Verify simulated prerequisites",
+      "Simulate one shared refresh",
+      "Simulate verification"
+    ]
+  },
+  {
+    "id": "refresh_defense_vs_position",
+    "option": 2007,
+    "name": "Defense vs. Position (shared 2006/2007 refresh)",
+    "short_name": "Defense vs. Position",
+    "department": "weekly_data",
+    "employee": "Shared Statistics",
+    "period_semantics": "completed",
+    "inspection": "shared_statistics",
+    "production_enabled": true,
+    "approval_required": true,
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [
+      {
+        "operation": "refresh_weekly_data",
+        "requires": "SUCCESS"
+      },
+      {
+        "operation": "refresh_player_profiles",
+        "requires": "SUCCESS"
+      }
+    ],
+    "shared_execution_group": "statistics_2006_2007",
+    "refresh_policy": {
+      "automatically_refresh": false,
+      "requires_completed_game_availability": true
+    },
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 720,
+      "weekdays": []
+    },
+    "demo_stages": [
+      "Verify simulated prerequisites",
+      "Simulate one shared refresh",
+      "Simulate verification"
+    ]
+  }
+]

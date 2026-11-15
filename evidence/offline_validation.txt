@@ -1,0 +1,62 @@
+test_automatic_rollover_does_not_use_settings (test_weekly.PeriodTests.test_automatic_rollover_does_not_use_settings) ... ok
+test_invalid_calendar_and_future_manual_period_block (test_weekly.PeriodTests.test_invalid_calendar_and_future_manual_period_block) ... ok
+test_january_retains_nfl_season_and_end_boundary_blocks (test_weekly.PeriodTests.test_january_retains_nfl_season_and_end_boundary_blocks) ... ok
+test_manual_historical_period_is_preserved (test_weekly.PeriodTests.test_manual_historical_period_is_preserved) ... ok
+test_tuesday_gate_and_dst (test_weekly.PeriodTests.test_tuesday_gate_and_dst) ... ok
+test_week_7_and_8_are_completed_6_and_7 (test_weekly.PeriodTests.test_week_7_and_8_are_completed_6_and_7) ... ok
+test_week_one_is_blocked_and_other_operations_keep_semantics (test_weekly.PeriodTests.test_week_one_is_blocked_and_other_operations_keep_semantics) ... ok
+test_demo_queued_running_progress_success (test_foundation.FoundationTest.test_demo_queued_running_progress_success) ... ok
+test_worker_failure_is_independent (test_foundation.FoundationTest.test_worker_failure_is_independent) ... ok
+test_demo_approval_can_be_granted (test_foundation.FoundationTest.test_demo_approval_can_be_granted) ... ok
+test_demo_approval_rejection (test_foundation.FoundationTest.test_demo_approval_rejection) ... ok
+test_duplicate_job_prevented (test_foundation.FoundationTest.test_duplicate_job_prevented) ... ok
+test_simultaneous_submissions_create_one_job (test_foundation.FoundationTest.test_simultaneous_submissions_create_one_job) ... ok
+test_dependency_waits_then_runs (test_foundation.FoundationTest.test_dependency_waits_then_runs) ... ok
+test_dependency_failure_propagates_only_to_dependent (test_foundation.FoundationTest.test_dependency_failure_propagates_only_to_dependent) ... ok
+test_dependency_conflict_does_not_leave_orphaned_parent (test_foundation.FoundationTest.test_dependency_conflict_does_not_leave_orphaned_parent) ... ok
+test_persistence_and_structured_logs (test_foundation.FoundationTest.test_persistence_and_structured_logs) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.676s
+
+OK
+{
+  "python_files_parsed": 64,
+  "relative_imports": "checked",
+  "markdown_links": 81,
+  "mermaid_blocks": 4,
+  "mermaid_validation": "delimiter/type lint only; no rendering engine",
+  "unchanged_source_files_checked": 104,
+  "forbidden": [],
+  "sensitive": [],
+  "issues": [],
+  "config": {
+    "workflows": 6,
+    "operations": 16,
+    "catalog_entries": 17
+  },
+  "asset_check": {
+    "viewports": [
+      [
+        600,
+        350
+      ],
+      [
+        1200,
+        700
+      ]
+    ],
+    "animation_states": 9,
+    "unique_frame_files": 16,
+    "emote_icons": 15,
+    "ffp_used": false,
+    "gui_host_started": false,
+    "passed": true
+  },
+  "tests": 17,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "execution_scope": "Disposable fixture SQLite and manual demo ticks only; no GUI/host/scheduler startup or producer"
+}

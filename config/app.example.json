@@ -1,0 +1,520 @@
+{
+  "background": "assets/room_blank_v1.png",
+  "reference_size": [
+    1670,
+    941
+  ],
+  "tv_screen": [
+    966,
+    78,
+    1235,
+    213
+  ],
+  "window_size": [
+    600,
+    350
+  ],
+  "source_project": "C:/path/to/fantasy_football_projects",
+  "source_interpreter": "C:/path/to/fantasy_football_projects/venv/Scripts/python.exe",
+  "season": 2026,
+  "week": 8,
+  "future_scene": {
+    "employees": [],
+    "chair_assignments": {},
+    "movement_enabled": false
+  },
+  "postit_board": [
+    1276,
+    79,
+    1538,
+    220
+  ],
+  "period_nameplate": [
+    987,
+    250,
+    1217,
+    283
+  ],
+  "small_abby": {
+    "enabled": true,
+    "image": "assets/avatars/small_abby/extracted/idle_south.png",
+    "assigned_options": [
+      1,
+      2
+    ],
+    "height": 92,
+    "speed": 70,
+    "bob_pixels": 0,
+    "pause_seconds": [
+      5,
+      11
+    ],
+    "start": "postit",
+    "destinations": [
+      "desk_1",
+      "tv",
+      "postit",
+      "coffee"
+    ],
+    "waypoints": {
+      "postit": [
+        1530,
+        400
+      ],
+      "tv": [
+        980,
+        400
+      ],
+      "coffee": [
+        470,
+        465
+      ],
+      "west_floor": [
+        540,
+        760
+      ],
+      "center_floor": [
+        980,
+        760
+      ],
+      "left_aisle": [
+        1245,
+        760
+      ],
+      "right_aisle": [
+        1530,
+        760
+      ],
+      "coffee_turn": [
+        540,
+        465
+      ],
+      "desk_1": [
+        1186,
+        425
+      ],
+      "desk_1_approach": [
+        1245,
+        425
+      ],
+      "desk_2": [
+        1186,
+        567
+      ],
+      "desk_2_approach": [
+        1245,
+        567
+      ],
+      "desk_3": [
+        1186,
+        709
+      ],
+      "desk_3_approach": [
+        1245,
+        709
+      ],
+      "desk_4": [
+        1444,
+        425
+      ],
+      "desk_4_approach": [
+        1530,
+        425
+      ],
+      "desk_5": [
+        1444,
+        567
+      ],
+      "desk_5_approach": [
+        1530,
+        567
+      ],
+      "desk_6": [
+        1444,
+        709
+      ],
+      "desk_6_approach": [
+        1530,
+        709
+      ]
+    },
+    "edges": [
+      [
+        "coffee",
+        "coffee_turn"
+      ],
+      [
+        "west_floor",
+        "center_floor"
+      ],
+      [
+        "tv",
+        "center_floor"
+      ],
+      [
+        "center_floor",
+        "left_aisle"
+      ],
+      [
+        "left_aisle",
+        "right_aisle"
+      ],
+      [
+        "right_aisle",
+        "postit"
+      ],
+      [
+        "coffee_turn",
+        "west_floor"
+      ],
+      [
+        "desk_2_approach",
+        "desk_1_approach"
+      ],
+      [
+        "desk_1_approach",
+        "desk_1"
+      ],
+      [
+        "desk_3_approach",
+        "desk_2_approach"
+      ],
+      [
+        "desk_2_approach",
+        "desk_2"
+      ],
+      [
+        "left_aisle",
+        "desk_3_approach"
+      ],
+      [
+        "desk_3_approach",
+        "desk_3"
+      ],
+      [
+        "desk_5_approach",
+        "desk_4_approach"
+      ],
+      [
+        "desk_4_approach",
+        "desk_4"
+      ],
+      [
+        "desk_6_approach",
+        "desk_5_approach"
+      ],
+      [
+        "desk_5_approach",
+        "desk_5"
+      ],
+      [
+        "right_aisle",
+        "desk_6_approach"
+      ],
+      [
+        "desk_6_approach",
+        "desk_6"
+      ]
+    ],
+    "animations": "assets/avatars/small_abby/extracted/animations.json",
+    "work_seconds": [
+      8,
+      15
+    ],
+    "happy_chance": 0.2,
+    "walk_cycle_distance": 40,
+    "emotes": "assets/scene/emotes.json",
+    "assigned_workstation": "desk_1",
+    "workstations": {
+      "desk_1": {
+        "origin": [
+          1078,
+          335
+        ],
+        "anchor": [
+          1186,
+          425
+        ],
+        "cushion": "red",
+        "props": {
+          "desk": {
+            "image": "assets/desk_1.png",
+            "crop": [
+              120,
+              178,
+              768,
+              1515
+            ],
+            "box": [
+              7,
+              0,
+              70,
+              129
+            ]
+          },
+          "laptop": {
+            "box": [
+              39,
+              65,
+              62,
+              83
+            ]
+          }
+        }
+      },
+      "desk_2": {
+        "origin": [
+          1078,
+          477
+        ],
+        "anchor": [
+          1186,
+          567
+        ],
+        "cushion": "white",
+        "props": {
+          "desk": {
+            "image": "assets/desk_2.png",
+            "crop": [
+              128,
+              181,
+              753,
+              1482
+            ],
+            "box": [
+              8,
+              0,
+              70,
+              129
+            ]
+          },
+          "laptop": {
+            "box": [
+              40,
+              65,
+              63,
+              83
+            ]
+          }
+        }
+      },
+      "desk_3": {
+        "origin": [
+          1078,
+          619
+        ],
+        "anchor": [
+          1186,
+          709
+        ],
+        "cushion": "green",
+        "props": {
+          "desk": {
+            "image": "assets/desk_3.png",
+            "crop": [
+              94,
+              124,
+              793,
+              1580
+            ],
+            "box": [
+              8,
+              0,
+              70,
+              129
+            ]
+          },
+          "laptop": {
+            "box": [
+              39,
+              65,
+              63,
+              84
+            ]
+          }
+        }
+      },
+      "desk_4": {
+        "origin": [
+          1336,
+          335
+        ],
+        "anchor": [
+          1444,
+          425
+        ],
+        "cushion": "red",
+        "props": {
+          "desk": {
+            "image": "assets/desk_4.png",
+            "crop": [
+              111,
+              153,
+              777,
+              1548
+            ],
+            "box": [
+              8,
+              0,
+              70,
+              129
+            ]
+          },
+          "laptop": {
+            "box": [
+              39,
+              65,
+              63,
+              84
+            ]
+          }
+        }
+      },
+      "desk_5": {
+        "origin": [
+          1336,
+          477
+        ],
+        "anchor": [
+          1444,
+          567
+        ],
+        "cushion": "white",
+        "props": {
+          "desk": {
+            "image": "assets/desk_5.png",
+            "crop": [
+              124,
+              172,
+              763,
+              1510
+            ],
+            "box": [
+              8,
+              0,
+              70,
+              129
+            ]
+          },
+          "laptop": {
+            "box": [
+              39,
+              65,
+              63,
+              84
+            ]
+          }
+        }
+      },
+      "desk_6": {
+        "origin": [
+          1336,
+          619
+        ],
+        "anchor": [
+          1444,
+          709
+        ],
+        "cushion": "green",
+        "props": {
+          "desk": {
+            "image": "assets/desk_6.png",
+            "crop": [
+              295,
+              167,
+              827,
+              1291
+            ],
+            "box": [
+              9,
+              0,
+              70,
+              129
+            ]
+          },
+          "laptop": {
+            "box": [
+              40,
+              65,
+              63,
+              83
+            ]
+          }
+        }
+      }
+    }
+  },
+  "scene_objects": [],
+  "workstation_assets": {
+    "desk": {
+      "box": [
+        8,
+        0,
+        70,
+        129
+      ]
+    },
+    "laptop": {
+      "image": "assets/scene/laptop.png",
+      "crop": [
+        8,
+        8,
+        465,
+        369
+      ],
+      "box": [
+        33,
+        63,
+        57,
+        82
+      ]
+    },
+    "cushions": {
+      "red": {
+        "image": "assets/scene/cushions/red_cussion.png",
+        "crop": [
+          317,
+          441,
+          936,
+          851
+        ],
+        "box": [
+          76,
+          69,
+          140,
+          111
+        ]
+      },
+      "white": {
+        "image": "assets/scene/cushions/white_cussion.png",
+        "crop": [
+          286,
+          427,
+          968,
+          894
+        ],
+        "box": [
+          76,
+          68,
+          140,
+          112
+        ]
+      },
+      "green": {
+        "image": "assets/scene/cushions/green_cussion.png",
+        "crop": [
+          328,
+          438,
+          922,
+          863
+        ],
+        "box": [
+          76,
+          67,
+          140,
+          113
+        ]
+      }
+    }
+  }
+}

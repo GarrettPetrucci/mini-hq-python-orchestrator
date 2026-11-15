@@ -1,0 +1,285 @@
+[
+  {
+    "id": "consensus_rankings",
+    "name": "Consensus Rankings",
+    "worker": "Consensus Rankings Specialist",
+    "source_project": "den_fantasy",
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [],
+    "manual_enabled": true,
+    "production_enabled": false,
+    "approval_required": true,
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 60,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "entrypoints": [
+      {
+        "action": "refresh",
+        "arguments": [
+          "-m",
+          "weekly_consensus_rankings.weekly_workflow",
+          "--season",
+          "{season}",
+          "--weeks",
+          "{week}",
+          "--refresh-only"
+        ]
+      },
+      {
+        "action": "calculate",
+        "arguments": [
+          "weekly_consensus_rankings/weekly_consensus.py",
+          "--season",
+          "{season}",
+          "--week",
+          "{week}"
+        ]
+      },
+      {
+        "action": "render",
+        "arguments": [
+          "weekly_consensus_rankings/weekly_consensus_visual.py",
+          "--season",
+          "{season}",
+          "--week",
+          "{week}",
+          "--no-open"
+        ]
+      }
+    ],
+    "completion_validator": "weekly_consensus_rankings.public_library.active; website approval fingerprint is separate"
+  },
+  {
+    "id": "injury_reports",
+    "name": "Injury Reports",
+    "worker": "Injury Reports Specialist",
+    "source_project": "den_fantasy",
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [],
+    "manual_enabled": true,
+    "production_enabled": false,
+    "approval_required": true,
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        2,
+        5
+      ]
+    },
+    "entrypoints": [
+      {
+        "action": "refresh",
+        "arguments": [
+          "-m",
+          "weekly_injury_reports.refresh_backend",
+          "--season",
+          "{season}",
+          "--week",
+          "{week}"
+        ]
+      },
+      {
+        "action": "prepare",
+        "requires_open_phase": true,
+        "arguments": [
+          "-m",
+          "weekly_injury_reports.injury_story_builder",
+          "--season",
+          "{season}",
+          "--week",
+          "{week}",
+          "--phase",
+          "{phase}"
+        ]
+      },
+      {
+        "action": "render",
+        "requires_open_phase": true,
+        "arguments": [
+          "-m",
+          "weekly_injury_reports.weekly_report",
+          "--season",
+          "{season}",
+          "--week",
+          "{week}",
+          "--phase",
+          "{phase}"
+        ]
+      },
+      {
+        "action": "historical",
+        "requires_authenticated_history": true,
+        "arguments": [
+          "-m",
+          "weekly_injury_reports.weekly_report",
+          "--season",
+          "{season}",
+          "--week",
+          "{week}",
+          "--historical",
+          "--phase",
+          "{phase}"
+        ]
+      }
+    ],
+    "completion_validator": "weekly_injury_reports.public_library.active; phase and immutable history checks remain authoritative"
+  },
+  {
+    "id": "website_publisher",
+    "name": "Website Publisher",
+    "worker": "Website Publisher",
+    "source_project": "den_fantasy",
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [
+      {
+        "workflow": "consensus_rankings",
+        "when": "rankings_requested",
+        "requires": "authenticated publication AND website registry fingerprint approval",
+        "evidence": "den_fantasy_website/tools/website_sync/rankings.py:prepare; core.py:inspect"
+      }
+    ],
+    "manual_enabled": true,
+    "production_enabled": false,
+    "approval_required": true,
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 120,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "entrypoints": [
+      {
+        "action": "local_sync",
+        "arguments": [
+          "den_fantasy_website/tools/update_website.py",
+          "--apply",
+          "--season",
+          "{season}",
+          "--week",
+          "{week}"
+        ]
+      }
+    ],
+    "completion_validator": "website_sync.core.inspect fingerprints and catalog; local sync does not mean public deployment"
+  },
+  {
+    "id": "weekly_data",
+    "name": "Weekly Data",
+    "worker": "Weekly Data employee",
+    "source_project": "den_fantasy",
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [],
+    "manual_enabled": true,
+    "production_enabled": false,
+    "approval_required": true,
+    "entrypoints": [],
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "completion_validator": "Operation-specific verification required"
+  },
+  {
+    "id": "best_team",
+    "name": "Best Team",
+    "worker": "Best Team employee",
+    "source_project": "den_fantasy",
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [],
+    "manual_enabled": true,
+    "production_enabled": false,
+    "approval_required": true,
+    "entrypoints": [],
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "completion_validator": "Operation-specific verification required"
+  },
+  {
+    "id": "target_share",
+    "name": "Target Share",
+    "worker": "Target Share employee",
+    "source_project": "den_fantasy",
+    "required_parameters": [
+      "season",
+      "week"
+    ],
+    "dependencies": [],
+    "manual_enabled": true,
+    "production_enabled": false,
+    "approval_required": true,
+    "entrypoints": [],
+    "schedule": {
+      "enabled": false,
+      "mode": "read_only",
+      "interval_minutes": 1440,
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "completion_validator": "Operation-specific verification required"
+  }
+]

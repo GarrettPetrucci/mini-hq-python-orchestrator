@@ -1,0 +1,190 @@
+{
+  "provenance": "Owner attestation dated 2026-11-15: all artwork AI-generated; no intentional external artwork incorporation. Not independent generation-chain proof.",
+  "files": [
+    {
+      "path": "assets/avatars/small_abby/extracted/animations.json",
+      "sha256": "f4e5cba5f18329cfff2cd1473fd1f9b803013701af8aff54ed2bca9ac2f53737",
+      "bytes": 1369,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/idle_east.png",
+      "sha256": "7f85f87acc77c2607556de5511e3197b39c77f756ef02b9b96e9191f4b55e11a",
+      "bytes": 19002,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/idle_north.png",
+      "sha256": "55c00a8ad92e4b004f528b8cd926e4dce42e9ad0dfed9688be271950862089e1",
+      "bytes": 18402,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/idle_south.png",
+      "sha256": "1e72efb7c053efe1d9215c752b5a4f7f62b347af4133f68763426376b9016d73",
+      "bytes": 23097,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/idle_west.png",
+      "sha256": "0bddd74cde4ec45030ac76aa91589676fa5ca6dbe85d47428eefbebf0a9f98b8",
+      "bytes": 18876,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_east_01.png",
+      "sha256": "d0ee978c022eb057fbacb04c5b96309854285bcf2acedf05c6537e2543752479",
+      "bytes": 19534,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_east_02.png",
+      "sha256": "47f538ef34a06513569282c4611380b22686e37ef758b29bb1964e284ba1beba",
+      "bytes": 18536,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_east_03.png",
+      "sha256": "a5c00ab8a58b5bf35d65924cea5508ca4a593ceb8327d430bb8fa3afd31e524e",
+      "bytes": 19394,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_north_01.png",
+      "sha256": "4d67bd477940ed6d3c6f01482e804a98983427a2e21541db17a4f4a8b98e46aa",
+      "bytes": 18050,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_north_02.png",
+      "sha256": "8f478e6cfbe582186025416510d3b3ab87528e3b4c155be2e045d2e176a4e784",
+      "bytes": 18295,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_north_03.png",
+      "sha256": "0fb53259ddc6e0ce08494099f242f760c71e6d0c5d9cba0145903b2ebc0a750c",
+      "bytes": 18208,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_south_01.png",
+      "sha256": "60856d6c990647e3e2bd253a84a493914fbff8c2be4240d6a22a897a8e142a60",
+      "bytes": 21330,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_south_02.png",
+      "sha256": "8cb114a6a29b92c5145914de32aedb8594f32041a82a3bcedab09bc0418c8dc5",
+      "bytes": 21289,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_south_03.png",
+      "sha256": "c4802c8e1c8ed2f61bdc38e0cd28a1530a768011f6257f9ce48548c778992a89",
+      "bytes": 21440,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_west_01.png",
+      "sha256": "7d2c3d3a62b82eee3fbb8092ee47b4bba396bb40b6b350fbd3fe53b37a02ceb6",
+      "bytes": 19378,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_west_02.png",
+      "sha256": "a60af8c1dbd7f2e37b4c862d73a871dc9a89643fd4665c76b47cac359cb8b2ec",
+      "bytes": 18501,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_west_03.png",
+      "sha256": "2d412f721b295614c620b1bedf88003014973b46da86ab5466d45e4946c7b8e8",
+      "bytes": 19743,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/desk_1.png",
+      "sha256": "41e336ca62cf6961cdef1b82dbb9e89021254c1a1a04c08387bc7a91677daec3",
+      "bytes": 978199,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/desk_2.png",
+      "sha256": "6017d453ad245d79364e78e9abf15c2255614dcdce33e23e598e93e06b432781",
+      "bytes": 832806,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/desk_3.png",
+      "sha256": "44eb80a3fe5a849ef65ef0ccdec385c2df1b208e9ece3cbee5f19dc5e9946278",
+      "bytes": 1091196,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/desk_4.png",
+      "sha256": "fe8561a99fe408611cec1e8c62705224bd02851efcbec522c390c66da76afae7",
+      "bytes": 1028206,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/desk_5.png",
+      "sha256": "c09cdb63e74b251fa3dc36cddb3d5d835c73367e472d25ee5e83bda67c8e6f54",
+      "bytes": 855764,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/desk_6.png",
+      "sha256": "4c81acee4debd2fc54abf55a1ed2270cdf863c4ed14084356d5be35a9db23832",
+      "bytes": 646108,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/room_blank_v1.png",
+      "sha256": "fd5d5b0f110f28675f90501763a29632ad85e673df07efb6d523bc3c6c9d74af",
+      "bytes": 1797896,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/scene/cushions/green_cussion.png",
+      "sha256": "da1c5667d9a1e3dd47f9f9933876b77c0a6d1c340ddf88afdb86f68ba174e161",
+      "bytes": 279289,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/scene/cushions/red_cussion.png",
+      "sha256": "3aa3af2dd4176d2d59e94a0ebd7920b0afc9a1e28feb939e374fc6fe113a6a03",
+      "bytes": 280323,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/scene/cushions/white_cussion.png",
+      "sha256": "ab5e5b3e1524ebfb11d89a2afbb6b708386005ef76042f4fc327206eced910f0",
+      "bytes": 353487,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/scene/emotes.json",
+      "sha256": "f84b584468f7430f017187bac42115387f1f0039a414430fa10a790102301870",
+      "bytes": 1171,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/scene/emotes.png",
+      "sha256": "48470a782c4649f250c040f3096293a7dee0a391362de51db1ab814fed63635e",
+      "bytes": 715903,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    },
+    {
+      "path": "assets/scene/laptop.png",
+      "sha256": "fd7862742509c57fd7cfd6a4aa2bedc5996efdcfcd7b8e4a77d7bd090c3edc7c",
+      "bytes": 78371,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests"
+    }
+  ],
+  "omitted_reference_sheets": [
+    "assets/avatars/small_abby/small_abby_template.png",
+    "assets/avatars/small_abby/small_abby_directional_reference.png"
+  ],
+  "selected_assets": 30
+}

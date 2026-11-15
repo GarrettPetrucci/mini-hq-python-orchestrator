@@ -1,0 +1,38 @@
+[
+  {
+    "filename": "activity_center.png",
+    "width": 2546,
+    "height": 1384,
+    "format": "PNG",
+    "sha256": "7f446148e9e84d915d993b57c4638ec98b0fbfdbf37b4f05190af548843941d6",
+    "metadata_keys": [
+      "srgb",
+      "gamma",
+      "dpi"
+    ]
+  },
+  {
+    "filename": "office_view.png",
+    "width": 2552,
+    "height": 1389,
+    "format": "PNG",
+    "sha256": "078140183af7289aa502247a27ec58d753edec51d87493453a0254274bfe57b1",
+    "metadata_keys": [
+      "srgb",
+      "gamma",
+      "dpi"
+    ]
+  },
+  {
+    "filename": "operations_board.png",
+    "width": 2539,
+    "height": 1353,
+    "format": "PNG",
+    "sha256": "7f2590d41315c99628223e39dc506e8082cfd7ed30ccc748984fb5d3dc36d9ef",
+    "metadata_keys": [
+      "srgb",
+      "gamma",
+      "dpi"
+    ]
+  }
+]

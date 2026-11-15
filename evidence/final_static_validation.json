@@ -1,0 +1,15 @@
+{
+  "python_files_parsed": 64,
+  "relative_imports": "checked",
+  "markdown_links": 83,
+  "mermaid_blocks": 4,
+  "mermaid_validation": "delimiter/type lint only; no rendering engine",
+  "unchanged_source_files_checked": 104,
+  "forbidden": [],
+  "sensitive": [],
+  "issues": [],
+  "passed": true,
+  "included_images": 31,
+  "selected_assets": 30,
+  "security_scope": "Publishable files, config inspection, visual review and full PNG decode/chunk/EXIF inspection; exact Git index/history audit follows before commit."
+}

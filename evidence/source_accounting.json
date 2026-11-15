@@ -1,0 +1,677 @@
+{
+  "files": [
+    {
+      "path": "config/app.json",
+      "bytes": 9340,
+      "sha256": "f8904805121aba373d35778f56c3ae79f8a3468c51576039ddf1cc082a23a817",
+      "action": "sanitized example; original excluded"
+    },
+    {
+      "path": "config/data_producer_contract.json",
+      "bytes": 20666,
+      "sha256": "70d783f803c2845a55e620fa886053453e5d3fb34a48626ff35511582382fbfb",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "config/department_catalog.json",
+      "bytes": 5438,
+      "sha256": "21c8618fabf871cf74b1e31c49427a5e8552196bff66d8e828684517bdae46c4",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "config/operations.json",
+      "bytes": 16669,
+      "sha256": "4c1afa48f7bcd45a063bacda62aa66375f5e7924882c4b62e8c7c4edb2899ed0",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "config/statistics_producer_contract.json",
+      "bytes": 10684,
+      "sha256": "63f29c3d6d37560dcdb4e9cd3408da49f0203c74f6240e3a949af9484e03287f",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "config/workflows.json",
+      "bytes": 6644,
+      "sha256": "c8b6315e40dd3577f8b7dca05e7a8a42e8800dd914796f8a82bb56da4b34c2da",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "github_screenshots/activity_center.png",
+      "bytes": 139160,
+      "sha256": "7f446148e9e84d915d993b57c4638ec98b0fbfdbf37b4f05190af548843941d6",
+      "action": "copied unchanged to screenshots/"
+    },
+    {
+      "path": "github_screenshots/operations_board.png",
+      "bytes": 98782,
+      "sha256": "7f2590d41315c99628223e39dc506e8082cfd7ed30ccc748984fb5d3dc36d9ef",
+      "action": "copied unchanged to screenshots/"
+    },
+    {
+      "path": "launch.ps1",
+      "bytes": 388,
+      "sha256": "9e98243397a78727b26abc8c1efe77414837e39be0ded3cfccc5252cf270cf0b",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "launch.vbs",
+      "bytes": 361,
+      "sha256": "40ecd3856002f30d02f137de6330f863094390440b1f478345d187c46f666d1f",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/__init__.py",
+      "bytes": 78,
+      "sha256": "de86ac30c00613d292b0146f9671d640df0445c312a6ca9cdc3ac2d6986aa416",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/__main__.py",
+      "bytes": 7213,
+      "sha256": "d9c946b55c15703f8beb105cf2797a643ffb7d63fdb6f2f3ef8aee0e951f1df6",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/acceptance.py",
+      "bytes": 10159,
+      "sha256": "38457b9f1086f4b9fd1427fae5b42245ec1cddd58f14bd5313644df7c09fad59",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/acceptance_client.py",
+      "bytes": 3835,
+      "sha256": "72838bab40fb8768fa494317be507be9bd930a6b20d1b29edcf06fd4301e59f3",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/activity_ui.py",
+      "bytes": 29913,
+      "sha256": "cf4ee9969c8e6e12fe3ce276d1d272a4609945df2f8263c52224880c99820b72",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/adapters.py",
+      "bytes": 5759,
+      "sha256": "ea66d2f64a10a13016c26cdcb56201e47fc5078d98c4e9b4832f7d2cf27ebc27",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/background.py",
+      "bytes": 10975,
+      "sha256": "27e641d1db8395c35dc15ac037f059a917859794a072070f8e3a01d341fe4311",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/board_presenter.py",
+      "bytes": 15200,
+      "sha256": "fc1cbb6816c9907004fb455a66dd7a0783da6dd446f153a8e7ad656f9996dbdc",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/board_runtime.py",
+      "bytes": 8410,
+      "sha256": "407a293ec2567a72611afaba1d958f1ea9d7dceb72b8c9fe9c3026489d12893d",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/board_visuals.py",
+      "bytes": 23359,
+      "sha256": "30add4ef985fe6c19700e8acd43840ceccd362120c8d2ceb3188d1809c4a4bb5",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/config.py",
+      "bytes": 3577,
+      "sha256": "456c85f8fe400700f940dbf114539693c047d3011413dd6b7c8d6f5a2f48401a",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/controller.py",
+      "bytes": 22391,
+      "sha256": "1b0ac2f5afbe120d43ae59c2014ed2ae7c8504f16322ab3597fb6300e0c31994",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/data_bridge.py",
+      "bytes": 1449,
+      "sha256": "06805e9c5be6d6d9dacf42d2d58c3c07da681eab57d8c3d470985c8299f01b72",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/data_controller.py",
+      "bytes": 26476,
+      "sha256": "02b20dfd968e532fb8a97c2bdf0853aaf4fe2ad7e0f058cb3fee073b1cc793ba",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/data_policy.py",
+      "bytes": 6592,
+      "sha256": "cdb26e88f7948b1ca20e174c9ee1309b050ed9e63ff358f6892880579447204b",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/data_runs.py",
+      "bytes": 4830,
+      "sha256": "4520ab05224620da4011d721e0c763fdbba6773a435ca4fa1e58a8208e76118b",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/department_catalog.py",
+      "bytes": 6731,
+      "sha256": "446e07a0544a626ba3e99783cc7c948011b923d0f8618126cea3375217f1e3e6",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/diagnostics.py",
+      "bytes": 9802,
+      "sha256": "4b5d0e1bbd8dca0e47db2ec4ff8bd4ac4fce23e19353dc22596496fc83f34ce7",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/gui.py",
+      "bytes": 34272,
+      "sha256": "862a8242d877730429980eb754d72c93c8e62711402554443b7346773413e54d",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/monitoring.py",
+      "bytes": 48541,
+      "sha256": "8437a740e297876660b2a2f58dadab220a44f9eef236539c35f6a74b76acd4fe",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/npc.py",
+      "bytes": 9541,
+      "sha256": "3bfd09ee955a5bc42b042e2133317d485c6aa346fd57a53c2ede244232ec13c4",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/operation_probe.py",
+      "bytes": 8784,
+      "sha256": "fc22375ab3789b8e494730d24937452e6fb9cdb973e5411f93cb472fe06bbe65",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/operation_runner.py",
+      "bytes": 21248,
+      "sha256": "d2b9ea7781be7a46975e1cbbda421365ff385af1e3829d7ccf5d725ac5ad6cb1",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/operations_ui.py",
+      "bytes": 36274,
+      "sha256": "8be2117728fa01708ef68a8e3f00ee98b1dfda62550c690e7fce44c712528af9",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/owner.py",
+      "bytes": 9023,
+      "sha256": "395c30e810f64b372f3a03200da7384be9979211ac32de53964cd9310cb2b86e",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/periods.py",
+      "bytes": 4425,
+      "sha256": "d9e2d7ad1fcf906fb0ddcb23bf8e2353c87d4767f8ddc1aef7806ebfa64d4455",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/profiles.py",
+      "bytes": 7160,
+      "sha256": "192e9b70e703c127f6860c3c00f56854bdfb8c9d22809af9c332f363f29df545",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/profiles_bridge.py",
+      "bytes": 3096,
+      "sha256": "d400af6dee447a77473621b46cbf0cde6202480dabb2e80fba004587de53d87a",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/rankings_window.py",
+      "bytes": 7264,
+      "sha256": "57ffca50cecc3f26addb7845bf4c127281ac99ae930ae4a823995ff69569cf80",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/readiness.py",
+      "bytes": 3025,
+      "sha256": "b4684a431bede1f4c8b9f41e2b43a0463956b3a5d3e918742793ec75576ae088",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/readonly_probe.py",
+      "bytes": 8372,
+      "sha256": "d26d20d9a1b349be948d91a645b7c6818a81764ef86657df75a89c8a169601a6",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/scene.py",
+      "bytes": 8760,
+      "sha256": "6f27702edccdd397f41c834882b575683c0a77d25efa4061ceaa2e226740bd3c",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/scheduling.py",
+      "bytes": 4624,
+      "sha256": "e372c6744ccfb0a09388cfcb5381f69bfd41658bc04605d984e36cc75e428522",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/startup.py",
+      "bytes": 3659,
+      "sha256": "714af203ef4467c8c2d8afe62dbb19bbd26d49611cd6629383da8db074261e63",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/statistics_bridge.py",
+      "bytes": 3558,
+      "sha256": "cf8c434ef9a8e6cd93840b2ba55880c3c06f2e9737d207c34d1a617f07344abe",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/store.py",
+      "bytes": 16229,
+      "sha256": "366713a35c303fac30bb6ddca944962b2acdcfb190a55557e7673b4512215695",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/subprocess_adapter.py",
+      "bytes": 9501,
+      "sha256": "d2dd9f1d37a49484d6416da5c31edd2db22d413d0f2e276a88f1daf707ac6c02",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/tray.py",
+      "bytes": 6283,
+      "sha256": "49131996b9de065ae81e360fccebb17a85b284cb3162299796fcfe455689fe84",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/weekly.py",
+      "bytes": 6475,
+      "sha256": "2260c106d0b7fb4769f791dc3942aee6101486e35056e67a5a385dcd90356456",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "mini_hq/weekly_bridge.py",
+      "bytes": 11519,
+      "sha256": "ba664803b92c38c670d31fc7c5b90b56424361e3c64448af9bf4231a26e649ae",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 30,
+      "sha256": "979ddc75b78a5b0dd4cf2f521693a6cbc939c9feecaf0fd96ef82a651adfe501",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_acceptance.py",
+      "bytes": 27783,
+      "sha256": "8f5fbb4b26fdc7ff8cc6f2209f4e7702a4d0c8a46b31647917099d80e1434f62",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_activity.py",
+      "bytes": 24235,
+      "sha256": "8fbb2b87c4fb18b216397dc7e6f9dc4038505e4cddd1ed244844e6345c39725b",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_activity_table.py",
+      "bytes": 10770,
+      "sha256": "0d7046b53d7d16aa9b975a70a3c870a29629f99823b53a7e4521ed96c49bc708",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_background.py",
+      "bytes": 14103,
+      "sha256": "58cc39652645752e38f1bc12ab4357421c2e8bba471f0fc99b991a997af88cf9",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_board_manual_week_hover.py",
+      "bytes": 14686,
+      "sha256": "ab50c79a5b97834bed867168ae0a444122127daebb7832c2e16114f78f8ee953",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_foundation.py",
+      "bytes": 20600,
+      "sha256": "400abfa4c0a8fe0378afa82e59537201c5e422360e9ff7819afbfd87d309eef9",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_full_pipeline_live_progress.py",
+      "bytes": 15788,
+      "sha256": "b76933a85f6949bb1fb84b04f9dc84a2b55d8bd302342b85b5795a0dc3cc1284",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_full_pipeline_reuse.py",
+      "bytes": 48714,
+      "sha256": "a9e9a59b9dba4ac36e0a2d43d1fb4b5a04f75c7ec78653f614e27abad817ed68",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_historical_week_loading.py",
+      "bytes": 7515,
+      "sha256": "b2402aefc603b03c60a8e3b14bf07f374daa8ec434531fe41e73f9ddf3d1d324",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_manual_popup_period.py",
+      "bytes": 12809,
+      "sha256": "cbaa6411f1488c11bff654682007602eef063069dee939edef4a53544e1b272b",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_manual_visual_choices.py",
+      "bytes": 31495,
+      "sha256": "53cf129f1de980991c427d9794adbadfa9edf9dbfa17fb8f620d66a6a37ea846",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_manual_visual_popup_style.py",
+      "bytes": 5015,
+      "sha256": "d7b86c4e400660fc333dc80e8e718cd387c10688b8d75f2afb7be6092fc181cd",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_npc.py",
+      "bytes": 26497,
+      "sha256": "9b93231228224dbd09ee4c2aa893329ddce92f4bbd4bb8e768bfadad098e9e67",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_operations.py",
+      "bytes": 21527,
+      "sha256": "c78a73ce9dfada853dc894b3dc871bdbfe3a9bff80226f3bead875ccc6af7e97",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_operations_board.py",
+      "bytes": 20372,
+      "sha256": "a00a1ffc1e4875c2af315c0a652fb7094e6d60aaf3a597d030054a6297de466a",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_operations_board_display.py",
+      "bytes": 4763,
+      "sha256": "17a0dad2bca3e65d9a18c4c79245f52edc7b04b42e16cd409d053280d2a18273",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_profiles.py",
+      "bytes": 20414,
+      "sha256": "7e88617836f4177997aee228c8cdbaeedf1b266ed7e461bb19681cbbb29f519d",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_unified_execution_board.py",
+      "bytes": 13915,
+      "sha256": "6741163cdbf95a7df5d1c0dac2ae1666be47231e9ce4f2955b0f218e9f94c541",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_visual_board_visibility.py",
+      "bytes": 8763,
+      "sha256": "a7d6d39851516e466b456a4e0ae0710acff46a7ccdd2a062d686eae5c1ee9e66",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_visual_details_navigation.py",
+      "bytes": 13131,
+      "sha256": "6f158e1ec805b4f9aa39a6eb6f2892db5eec4bbf4f32c4a6030aaa5daf7418e6",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_weekly.py",
+      "bytes": 29220,
+      "sha256": "c85bd0949f837857f440dd23d5ae670a0d3e38e263b54c7f57f7f76cab09cb60",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/test_weekly_activation.py",
+      "bytes": 13855,
+      "sha256": "2184eb9e32e83f5ee9cbb5ef02651b770b01adb32f298fd137b1ffb941792032",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "tests/ui_helpers.py",
+      "bytes": 365,
+      "sha256": "f41168e246cc48de30d3d511001a7e5bcaffa77ebebcf9145802d2b9345a2874",
+      "action": "copied unchanged"
+    }
+  ],
+  "added_assets": [
+    {
+      "path": "assets/avatars/small_abby/extracted/animations.json",
+      "sha256": "f4e5cba5f18329cfff2cd1473fd1f9b803013701af8aff54ed2bca9ac2f53737",
+      "bytes": 1369,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/idle_east.png",
+      "sha256": "7f85f87acc77c2607556de5511e3197b39c77f756ef02b9b96e9191f4b55e11a",
+      "bytes": 19002,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/idle_north.png",
+      "sha256": "55c00a8ad92e4b004f528b8cd926e4dce42e9ad0dfed9688be271950862089e1",
+      "bytes": 18402,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/idle_south.png",
+      "sha256": "1e72efb7c053efe1d9215c752b5a4f7f62b347af4133f68763426376b9016d73",
+      "bytes": 23097,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/idle_west.png",
+      "sha256": "0bddd74cde4ec45030ac76aa91589676fa5ca6dbe85d47428eefbebf0a9f98b8",
+      "bytes": 18876,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_east_01.png",
+      "sha256": "d0ee978c022eb057fbacb04c5b96309854285bcf2acedf05c6537e2543752479",
+      "bytes": 19534,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_east_02.png",
+      "sha256": "47f538ef34a06513569282c4611380b22686e37ef758b29bb1964e284ba1beba",
+      "bytes": 18536,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_east_03.png",
+      "sha256": "a5c00ab8a58b5bf35d65924cea5508ca4a593ceb8327d430bb8fa3afd31e524e",
+      "bytes": 19394,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_north_01.png",
+      "sha256": "4d67bd477940ed6d3c6f01482e804a98983427a2e21541db17a4f4a8b98e46aa",
+      "bytes": 18050,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_north_02.png",
+      "sha256": "8f478e6cfbe582186025416510d3b3ab87528e3b4c155be2e045d2e176a4e784",
+      "bytes": 18295,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_north_03.png",
+      "sha256": "0fb53259ddc6e0ce08494099f242f760c71e6d0c5d9cba0145903b2ebc0a750c",
+      "bytes": 18208,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_south_01.png",
+      "sha256": "60856d6c990647e3e2bd253a84a493914fbff8c2be4240d6a22a897a8e142a60",
+      "bytes": 21330,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_south_02.png",
+      "sha256": "8cb114a6a29b92c5145914de32aedb8594f32041a82a3bcedab09bc0418c8dc5",
+      "bytes": 21289,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_south_03.png",
+      "sha256": "c4802c8e1c8ed2f61bdc38e0cd28a1530a768011f6257f9ce48548c778992a89",
+      "bytes": 21440,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_west_01.png",
+      "sha256": "7d2c3d3a62b82eee3fbb8092ee47b4bba396bb40b6b350fbd3fe53b37a02ceb6",
+      "bytes": 19378,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_west_02.png",
+      "sha256": "a60af8c1dbd7f2e37b4c862d73a871dc9a89643fd4665c76b47cac359cb8b2ec",
+      "bytes": 18501,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/avatars/small_abby/extracted/walk_west_03.png",
+      "sha256": "2d412f721b295614c620b1bedf88003014973b46da86ab5466d45e4946c7b8e8",
+      "bytes": 19743,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/desk_1.png",
+      "sha256": "41e336ca62cf6961cdef1b82dbb9e89021254c1a1a04c08387bc7a91677daec3",
+      "bytes": 978199,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/desk_2.png",
+      "sha256": "6017d453ad245d79364e78e9abf15c2255614dcdce33e23e598e93e06b432781",
+      "bytes": 832806,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/desk_3.png",
+      "sha256": "44eb80a3fe5a849ef65ef0ccdec385c2df1b208e9ece3cbee5f19dc5e9946278",
+      "bytes": 1091196,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/desk_4.png",
+      "sha256": "fe8561a99fe408611cec1e8c62705224bd02851efcbec522c390c66da76afae7",
+      "bytes": 1028206,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/desk_5.png",
+      "sha256": "c09cdb63e74b251fa3dc36cddb3d5d835c73367e472d25ee5e83bda67c8e6f54",
+      "bytes": 855764,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/desk_6.png",
+      "sha256": "4c81acee4debd2fc54abf55a1ed2270cdf863c4ed14084356d5be35a9db23832",
+      "bytes": 646108,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/room_blank_v1.png",
+      "sha256": "fd5d5b0f110f28675f90501763a29632ad85e673df07efb6d523bc3c6c9d74af",
+      "bytes": 1797896,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/scene/cushions/green_cussion.png",
+      "sha256": "da1c5667d9a1e3dd47f9f9933876b77c0a6d1c340ddf88afdb86f68ba174e161",
+      "bytes": 279289,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/scene/cushions/red_cussion.png",
+      "sha256": "3aa3af2dd4176d2d59e94a0ebd7920b0afc9a1e28feb939e374fc6fe113a6a03",
+      "bytes": 280323,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/scene/cushions/white_cussion.png",
+      "sha256": "ab5e5b3e1524ebfb11d89a2afbb6b708386005ef76042f4fc327206eced910f0",
+      "bytes": 353487,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/scene/emotes.json",
+      "sha256": "f84b584468f7430f017187bac42115387f1f0039a414430fa10a790102301870",
+      "bytes": 1171,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/scene/emotes.png",
+      "sha256": "48470a782c4649f250c040f3096293a7dee0a391362de51db1ab814fed63635e",
+      "bytes": 715903,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    },
+    {
+      "path": "assets/scene/laptop.png",
+      "sha256": "fd7862742509c57fd7cfd6a4aa2bedc5996efdcfcd7b8e4a77d7bd090c3edc7c",
+      "bytes": 78371,
+      "reason": "Referenced by unchanged app configuration or its animation/emote manifests",
+      "action": "copied unchanged"
+    }
+  ],
+  "added_screenshot": {
+    "path": "github_screenshots/office_view.png",
+    "export_path": "screenshots/office_view.png",
+    "sha256": "078140183af7289aa502247a27ec58d753edec51d87493453a0254274bfe57b1",
+    "action": "copied unchanged"
+  },
+  "configuration_example_changes": [
+    "Replace private source_project/source_interpreter paths",
+    "Remove unused avatar template/directional_reference source-sheet keys"
+  ],
+  "excluded_groups": {
+    "assets": "397 unnecessary intermediate/retired/reference/preview/archive files",
+    "tools": "16 original operational/audit/artwork tools",
+    "private_docs": "Replaced by curated public documents",
+    "runtime": "All databases, keys, leases, logs, private receipts/sessions/backups",
+    "environment": "Virtual environments, caches and task work directories"
+  }
+}

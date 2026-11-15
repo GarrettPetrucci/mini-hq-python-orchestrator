@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-15",
+  "source": "Owner final portfolio release preparation request in this conversation",
+  "assertions": [
+    "Logic originated from owner ideas and engineering requirements using ChatGPT/Codex",
+    "No code intentionally copied from external projects",
+    "All artwork AI-generated",
+    "No external artwork intentionally downloaded or incorporated",
+    "MIT chosen for original software, subject to final repository review",
+    "Public portfolio preparation and local initial commit/tag authorized; publication still requires approval"
+  ],
+  "independence": "Attestation; not independent generation/provider/legal chain proof"
+}

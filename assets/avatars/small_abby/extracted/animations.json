@@ -1,0 +1,76 @@
+{
+  "source": "Canonical approved Template 1 directional artwork; cosmetic happy uses idle_south",
+  "canvas_size": [
+    160,
+    160
+  ],
+  "anchor": [
+    80,
+    153
+  ],
+  "standing_height": 142,
+  "states": {
+    "idle_south": {
+      "frames": [
+        "idle_south.png"
+      ],
+      "fps": 1
+    },
+    "walk_south": {
+      "frames": [
+        "walk_south_01.png",
+        "walk_south_02.png",
+        "walk_south_03.png"
+      ],
+      "fps": 7
+    },
+    "idle_north": {
+      "frames": [
+        "idle_north.png"
+      ],
+      "fps": 1
+    },
+    "walk_north": {
+      "frames": [
+        "walk_north_01.png",
+        "walk_north_02.png",
+        "walk_north_03.png"
+      ],
+      "fps": 7
+    },
+    "idle_east": {
+      "frames": [
+        "idle_east.png"
+      ],
+      "fps": 1
+    },
+    "walk_east": {
+      "frames": [
+        "walk_east_01.png",
+        "walk_east_02.png",
+        "walk_east_03.png"
+      ],
+      "fps": 7
+    },
+    "idle_west": {
+      "frames": [
+        "idle_west.png"
+      ],
+      "fps": 1
+    },
+    "walk_west": {
+      "frames": [
+        "walk_west_01.png",
+        "walk_west_02.png",
+        "walk_west_03.png"
+      ],
+      "fps": 7
+    },
+    "happy": {
+      "frames": [
+        "idle_south.png"
+      ],
+      "fps": 1
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "schema": "den-fantasy.departments.v1",
+  "operations": [
+    {
+      "number": "1001",
+      "department": "1000",
+      "operation_id": "build_legacy_website",
+      "launcher_key": "build_static_website",
+      "legacy_option": 13,
+      "execution_priority": 130,
+      "label": "Build / Refresh Static Website",
+      "pending": false,
+      "inactive": false
+    },
+    {
+      "number": "1002",
+      "department": "1000",
+      "operation_id": "sync_den_website",
+      "launcher_key": "update_den_website",
+      "legacy_option": 14,
+      "execution_priority": 140,
+      "label": "Update Den Fantasy Website",
+      "pending": false,
+      "inactive": false
+    },
+    {
+      "number": "2001",
+      "department": "2000",
+      "operation_id": "refresh_weekly_data",
+      "launcher_key": "refresh_completed_weekly_data",
+      "legacy_option": 1,
+      "execution_priority": 10,
+      "label": "Refresh Completed Weekly Data",
+      "pending": false,
+      "inactive": false
+    },
+    {
+      "number": "2002",
+      "department": "2000",
+      "operation_id": "refresh_player_profiles",
+      "launcher_key": "refresh_player_profiles",
+      "legacy_option": 2,
+      "execution_priority": 20,
+      "label": "Refresh Player Profiles",
+      "pending": false,
+      "inactive": false
+    },
+    {
+      "number": "2003",
+      "department": "2000",
+      "operation_id": "refresh_rankings_sources",
+      "launcher_key": "refresh_consensus_rankings",
+      "legacy_option": 11,
+      "execution_priority": 110,
+      "label": "Refresh Consensus Rankings",
+      "pending": false,
+      "inactive": false
+    },
+    {
+      "number": "2004",
+      "department": "2000",
+      "operation_id": "refresh_injury_data",
+      "launcher_key": "refresh_injury_data",
+      "legacy_option": 3,
+      "execution_priority": 30,
+      "label": "Refresh Injury Data",
+      "pending": false,
+      "inactive": false
+    },
+    {
+      "number": "2005",
+      "department": "2000",
+      "operation_id": "prepare_injury_stories",
+      "launcher_key": "prepare_injury_stories",
+      "legacy_option": 4,
+      "execution_priority": 40,
+      "label": "Prepare Injury Stories",
+      "pending": false,
+      "inactive": false
+    },
+    {
+      "number": "3001",
+      "department": "3000",
+      "operation_id": "build_consensus_rankings",
+      "launcher_key": "build_consensus_rankings",
+      "legacy_option": 12,
+      "execution_priority": 120,
+      "label": "Build & Open Consensus Rankings",
+      "pending": false,
+      "inactive": false
+    },
+    {
+      "number": "3002",
+      "department": "3000",
+      "operation_id": null,
+      "launcher_key": "generate_weekly_fantasy_charts",
+      "legacy_option": null,
+      "execution_priority": 125,
+      "label": "Generate Weekly Fantasy Charts",
+      "pending": true,
+      "inactive": false
+    },
+    {
+      "number": "3003",
+      "department": "3000",
+      "operation_id": "render_afc_west_injuries",
+      "launcher_key": "render_afc_west_injuries",
+      "legacy_option": 5,
+      "execution_priority": 50,
+      "label": "Create AFC West Injury Visuals",
+      "pending": false,
+      "inactive": false
+    },
+    {
+      "number": "3004",
+      "department": "3000",
+      "operation_id": "render_all_team_injuries",
+      "launcher_key": "render_all_team_injuries",
+      "legacy_option": 6,
+      "execution_priority": 60,
+      "label": "Create All-Team Injury Report",
+      "pending": false,
+      "inactive": false
+    },
+    {
+      "number": "10001",
+      "department": "10000",
+      "operation_id": "build_best_team",
+      "launcher_key": "build_best_ppr_weekly_team",
+      "legacy_option": 7,
+      "execution_priority": 70,
+      "label": "Build Best PPR Weekly Team",
+      "pending": false,
+      "inactive": true
+    },
+    {
+      "number": "10002",
+      "department": "10000",
+      "operation_id": "render_best_team",
+      "launcher_key": "render_best_ppr_weekly_team",
+      "legacy_option": 8,
+      "execution_priority": 80,
+      "label": "Create Best PPR Team Visual",
+      "pending": false,
+      "inactive": true
+    },
+    {
+      "number": "10003",
+      "department": "10000",
+      "operation_id": "calculate_target_share",
+      "launcher_key": "calculate_team_target_share",
+      "legacy_option": 9,
+      "execution_priority": 90,
+      "label": "Calculate Team Target Share",
+      "pending": false,
+      "inactive": true
+    },
+    {
+      "number": "10004",
+      "department": "10000",
+      "operation_id": "render_target_share",
+      "launcher_key": "render_team_target_share",
+      "legacy_option": 10,
+      "execution_priority": 100,
+      "label": "Create Target Share Visuals",
+      "pending": false,
+      "inactive": true
+    },
+    {
+      "number": "2006",
+      "department": "2000",
+      "operation_id": "refresh_player_usage",
+      "launcher_key": "refresh_player_usage",
+      "legacy_option": null,
+      "execution_priority": 45,
+      "label": "Player Usage (shared 2006/2007 refresh)",
+      "pending": false,
+      "inactive": false
+    },
+    {
+      "number": "2007",
+      "department": "2000",
+      "operation_id": "refresh_defense_vs_position",
+      "launcher_key": "refresh_defense_vs_position",
+      "legacy_option": null,
+      "execution_priority": 46,
+      "label": "Defense vs. Position (shared 2006/2007 refresh)",
+      "pending": false,
+      "inactive": false
+    }
+  ]
+}
