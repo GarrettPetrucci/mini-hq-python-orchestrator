@@ -2,7 +2,13 @@
 
 A Windows desktop application that schedules, launches, and monitors a separate Python data-processing platform. Mini HQ combines a Tkinter interface with a background controller, subprocess isolation, SQLite execution history, and safeguards against overlapping producer runs.
 
-**Completed historical custom orchestrator. Airflow migration planned.** This portfolio snapshot was prepared November 15, 2026. The working application has been preserved; retirement and migration have not occurred.
+**Historical custom workflow orchestrator.** This portfolio snapshot was prepared November 15, 2026 and is retained for engineering reference. The newer [DEN Fantasy Analytics](https://github.com/GarrettPetrucci/den-fantasy-analytics) portfolio documents the later Airflow-based orchestration approach; this repository remains a separate historical implementation.
+
+## Engineering at a glance
+
+- Python/Tkinter desktop UI with a single background controller and Windows local IPC.
+- Calendar-based scheduling, explicit dependency admission, subprocess isolation, durable SQLite run history and concurrency safeguards.
+- Monitoring, failure evidence and graceful shutdown that avoid presenting interrupted work as successful.
 
 ## Project overview
 
